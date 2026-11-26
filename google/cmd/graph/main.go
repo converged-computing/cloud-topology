@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/jgf"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
 )
 
 func main() {

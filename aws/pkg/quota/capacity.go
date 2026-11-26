@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/storage"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/storage"
 )
 
 // Capacity is how many nodes of an instance type an account can run in a region.

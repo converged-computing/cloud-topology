@@ -15,7 +15,7 @@ package storage
 import (
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // support lists, per disk type, the machine families or series (where a family's series

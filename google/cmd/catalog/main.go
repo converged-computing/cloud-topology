@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/catalog"
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/catalog"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func main() {

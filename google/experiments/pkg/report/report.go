@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/plan"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/plan"
 )
 
 // Arms are the experiment's arms, in the order they run. Each is a directory under the

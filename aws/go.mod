@@ -1,8 +1,8 @@
-module github.com/converged-computing/google-cloud-topology/aws
+module github.com/converged-computing/cloud-topology/aws
 
 go 1.26.0
 
-replace github.com/converged-computing/google-cloud-topology => ../google
+replace github.com/converged-computing/cloud-topology => ../google
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.47.8
@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/pricing v1.51.5
 	github.com/aws/aws-sdk-go-v2/service/servicequotas v1.43.11
 	github.com/aws/aws-sdk-go-v2/service/sts v1.51.9
-	github.com/converged-computing/google-cloud-topology v0.0.0
+	github.com/converged-computing/cloud-topology v0.0.0
 )
 
 require (

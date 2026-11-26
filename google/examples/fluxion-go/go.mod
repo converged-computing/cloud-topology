@@ -1,4 +1,4 @@
-module github.com/converged-computing/google-cloud-topology/examples/fluxion-go
+module github.com/converged-computing/cloud-topology/examples/fluxion-go
 
 go 1.26.0
 

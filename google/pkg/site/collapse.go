@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/pkg/jgf"
 )
 
 // Tree is a Fluxion graph folded for display: identical sibling subtrees are merged into

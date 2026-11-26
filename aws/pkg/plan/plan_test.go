@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/prices"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/quota"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/prices"
+	"github.com/converged-computing/cloud-topology/aws/pkg/quota"
 )
 
 func TestBuild(t *testing.T) {

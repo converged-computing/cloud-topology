@@ -3,7 +3,7 @@ package network
 import (
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func mt(name string, vcpus int, shared bool) database.MachineType {

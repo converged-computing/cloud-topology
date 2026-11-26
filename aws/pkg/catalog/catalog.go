@@ -14,7 +14,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/ec2"
 	"github.com/aws/aws-sdk-go-v2/service/ec2/types"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
 )
 
 // Options selects which instance types to keep.

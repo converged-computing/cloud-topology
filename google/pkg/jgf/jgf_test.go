@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
 )
 
 func load(t *testing.T) *database.Database {

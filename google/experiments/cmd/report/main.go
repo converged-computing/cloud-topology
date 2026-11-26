@@ -8,8 +8,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/converged-computing/google-cloud-topology/experiments/pkg/report"
-	"github.com/converged-computing/google-cloud-topology/pkg/plan"
+	"github.com/converged-computing/cloud-topology/experiments/pkg/report"
+	"github.com/converged-computing/cloud-topology/pkg/plan"
 )
 
 func main() {

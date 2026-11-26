@@ -3,7 +3,7 @@ package prices
 import (
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func sku(desc, group, usage string, nanos int64, regions ...string) SKU {

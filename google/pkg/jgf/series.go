@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // UnitsFunc returns the vCPUs and GPUs quota allows for a series and provisioning

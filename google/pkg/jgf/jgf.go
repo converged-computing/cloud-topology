@@ -8,10 +8,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/network"
-	"github.com/converged-computing/google-cloud-topology/pkg/storage"
-	"github.com/converged-computing/google-cloud-topology/pkg/topology"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/network"
+	"github.com/converged-computing/cloud-topology/pkg/storage"
+	"github.com/converged-computing/cloud-topology/pkg/topology"
 )
 
 // Metadata is the per-vertex metadata Fluxion reads from JGF.

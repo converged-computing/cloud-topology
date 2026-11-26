@@ -14,10 +14,10 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/graphdb"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
-	"github.com/converged-computing/google-cloud-topology/pkg/site"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/graphdb"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/site"
 )
 
 type list []string

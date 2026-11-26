@@ -3,7 +3,7 @@ package quota
 import (
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // Rules come from the CPU and GPU quota tables in

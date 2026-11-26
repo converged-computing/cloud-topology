@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/experiments/pkg/latency"
+	"github.com/converged-computing/cloud-topology/experiments/pkg/latency"
 )
 
 type list []string

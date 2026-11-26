@@ -13,10 +13,10 @@ import (
 	"strings"
 	"text/tabwriter"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/plan"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
-	"github.com/converged-computing/google-cloud-topology/pkg/sizing"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/plan"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/sizing"
 )
 
 func main() {

@@ -5,7 +5,7 @@ package sizing
 import (
 	"sort"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // Request is a total amount of resources, independent of machine size.

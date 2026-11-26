@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/jgf"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
-	"github.com/converged-computing/google-cloud-topology/pkg/topology"
+	"github.com/converged-computing/cloud-topology/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/topology"
 )
 
 func TestExport(t *testing.T) {

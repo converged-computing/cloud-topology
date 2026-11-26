@@ -3,7 +3,7 @@ package sizing
 import (
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func n2(v int) database.MachineType {
