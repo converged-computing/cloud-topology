@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/plan"
+	"github.com/converged-computing/cloud-topology/pkg/plan"
 )
 
 func TestBuild(t *testing.T) {

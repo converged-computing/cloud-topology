@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/client"
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/client"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func start(t *testing.T) *client.Client {

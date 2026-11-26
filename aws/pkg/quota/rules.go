@@ -3,7 +3,7 @@ package quota
 import (
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
 )
 
 // Instance classes from https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-quotas.html

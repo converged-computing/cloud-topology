@@ -11,12 +11,12 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/graphdb"
-	"github.com/converged-computing/google-cloud-topology/pkg/site"
+	"github.com/converged-computing/cloud-topology/pkg/graphdb"
+	"github.com/converged-computing/cloud-topology/pkg/site"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/jgf"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/quota"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/aws/pkg/quota"
 )
 
 func main() {

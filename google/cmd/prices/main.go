@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/prices"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/prices"
 )
 
 func main() {

@@ -12,7 +12,7 @@ import (
 	"cloud.google.com/go/compute/apiv1/computepb"
 	"google.golang.org/api/iterator"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // Options selects which machine types to keep.

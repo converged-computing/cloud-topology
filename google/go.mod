@@ -1,4 +1,4 @@
-module github.com/converged-computing/google-cloud-topology
+module github.com/converged-computing/cloud-topology
 
 go 1.26.0
 

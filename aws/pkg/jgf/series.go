@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"strings"
 
-	gjgf "github.com/converged-computing/google-cloud-topology/pkg/jgf"
+	gjgf "github.com/converged-computing/cloud-topology/pkg/jgf"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
 )
 
 // UnitsFunc returns the vCPUs and accelerators quota allows for a series and purchasing

@@ -12,9 +12,9 @@ import (
 	"github.com/aws/aws-sdk-go-v2/config"
 	"github.com/aws/aws-sdk-go-v2/service/ec2"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/catalog"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/storage"
+	"github.com/converged-computing/cloud-topology/aws/pkg/catalog"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/storage"
 )
 
 func main() {

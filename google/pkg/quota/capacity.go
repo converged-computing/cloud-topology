@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/storage"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/storage"
 )
 
 // Check is one quota's contribution to a capacity result.

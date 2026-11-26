@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/topology"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/topology"
 )
 
 func load(t *testing.T) *database.Database {

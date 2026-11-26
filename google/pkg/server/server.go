@@ -11,10 +11,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/jgf"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
-	"github.com/converged-computing/google-cloud-topology/pkg/sizing"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/sizing"
 )
 
 // Server holds the loaded database and serves queries against it.

@@ -5,7 +5,7 @@ import (
 
 	"cloud.google.com/go/cloudquotas/apiv1/cloudquotaspb"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 func used(v float64) *float64 { return &v }

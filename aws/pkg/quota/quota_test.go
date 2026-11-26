@@ -3,7 +3,7 @@ package quota
 import (
 	"testing"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
 )
 
 func TestClass(t *testing.T) {

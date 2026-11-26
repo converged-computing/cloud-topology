@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // Client talks to a metadata server.

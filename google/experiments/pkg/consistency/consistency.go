@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/topology"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/topology"
 )
 
 // Source is one database to compare, under a label.

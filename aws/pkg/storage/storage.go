@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
 )
 
 // VolumeTypes are the current EBS volume types; sizes in GiB (the page's TiB × 1024).

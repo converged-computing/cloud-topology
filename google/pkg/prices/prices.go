@@ -17,7 +17,7 @@ import (
 
 	"golang.org/x/oauth2/google"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/database"
 )
 
 // ComputeService is the Cloud Billing service id of Compute Engine.

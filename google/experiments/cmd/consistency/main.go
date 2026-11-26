@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/experiments/pkg/consistency"
+	"github.com/converged-computing/cloud-topology/experiments/pkg/consistency"
 )
 
 type list []string

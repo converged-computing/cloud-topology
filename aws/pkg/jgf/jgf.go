@@ -18,11 +18,11 @@ import (
 	"strconv"
 	"strings"
 
-	gjgf "github.com/converged-computing/google-cloud-topology/pkg/jgf"
-	"github.com/converged-computing/google-cloud-topology/pkg/topology"
+	gjgf "github.com/converged-computing/cloud-topology/pkg/jgf"
+	"github.com/converged-computing/cloud-topology/pkg/topology"
 
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/aws/pkg/storage"
+	"github.com/converged-computing/cloud-topology/aws/pkg/database"
+	"github.com/converged-computing/cloud-topology/aws/pkg/storage"
 )
 
 // Graph and Vertex are the shared JGF types.

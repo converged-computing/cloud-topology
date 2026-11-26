@@ -9,7 +9,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/server"
+	"github.com/converged-computing/cloud-topology/pkg/server"
 )
 
 func main() {

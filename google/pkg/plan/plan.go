@@ -9,8 +9,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/converged-computing/google-cloud-topology/pkg/database"
-	"github.com/converged-computing/google-cloud-topology/pkg/quota"
+	"github.com/converged-computing/cloud-topology/pkg/database"
+	"github.com/converged-computing/cloud-topology/pkg/quota"
 )
 
 // Options controls capture planning.
