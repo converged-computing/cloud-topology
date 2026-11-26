@@ -1,0 +1,2260 @@
+{
+  "region": "us-central1",
+  "fetched": "2026-11-26T05:03:42Z",
+  "source": "cloudbilling.googleapis.com, 6F81-5844-456A",
+  "on_demand": {
+    "a2-highgpu-1g": 3.6734,
+    "a2-highgpu-2g": 7.3468,
+    "a2-highgpu-4g": 14.6935,
+    "a2-highgpu-8g": 29.3871,
+    "a2-megagpu-16g": 55.7395,
+    "a2-ultragpu-1g": 5.0277,
+    "a2-ultragpu-2g": 10.0554,
+    "a2-ultragpu-4g": 20.1108,
+    "a2-ultragpu-8g": 40.2216,
+    "a3-edgegpu-8g": 87.8325,
+    "a3-edgegpu-8g-nolssd": 87.8325,
+    "a3-highgpu-1g": 10.9791,
+    "a3-highgpu-2g": 21.9581,
+    "a3-highgpu-4g": 43.9162,
+    "a3-highgpu-8g": 87.8325,
+    "a3-megagpu-8g": 92.7432,
+    "a3-ultragpu-8g": 83.4918,
+    "a3-ultragpu-8g-nolssd": 83.4918,
+    "a4-highgpu-8g": 128.88,
+    "c2-standard-16": 0.8352,
+    "c2-standard-30": 1.5661,
+    "c2-standard-4": 0.2088,
+    "c2-standard-60": 3.1321,
+    "c2-standard-8": 0.4176,
+    "c2d-highcpu-112": 4.1979,
+    "c2d-highcpu-16": 0.5997,
+    "c2d-highcpu-2": 0.075,
+    "c2d-highcpu-32": 1.1994,
+    "c2d-highcpu-4": 0.1499,
+    "c2d-highcpu-56": 2.0989,
+    "c2d-highcpu-8": 0.2998,
+    "c2d-highmem-112": 6.8583,
+    "c2d-highmem-16": 0.9798,
+    "c2d-highmem-2": 0.1225,
+    "c2d-highmem-32": 1.9595,
+    "c2d-highmem-4": 0.2449,
+    "c2d-highmem-56": 3.4292,
+    "c2d-highmem-8": 0.4899,
+    "c2d-standard-112": 5.0847,
+    "c2d-standard-16": 0.7264,
+    "c2d-standard-2": 0.0908,
+    "c2d-standard-32": 1.4528,
+    "c2d-standard-4": 0.1816,
+    "c2d-standard-56": 2.5423,
+    "c2d-standard-8": 0.3632,
+    "c3-highcpu-176": 7.4846,
+    "c3-highcpu-192-metal": 8.6691,
+    "c3-highcpu-22": 0.9356,
+    "c3-highcpu-4": 0.1701,
+    "c3-highcpu-44": 1.8711,
+    "c3-highcpu-8": 0.3402,
+    "c3-highcpu-88": 3.7423,
+    "c3-highmem-176": 11.6431,
+    "c3-highmem-192-metal": 12.7016,
+    "c3-highmem-22": 1.4554,
+    "c3-highmem-4": 0.2646,
+    "c3-highmem-44": 2.9108,
+    "c3-highmem-8": 0.5292,
+    "c3-highmem-88": 5.8216,
+    "c3-standard-176": 8.8708,
+    "c3-standard-176-lssd": 8.8708,
+    "c3-standard-192-metal": 9.6772,
+    "c3-standard-22": 1.1088,
+    "c3-standard-22-lssd": 1.1088,
+    "c3-standard-4": 0.2016,
+    "c3-standard-4-lssd": 0.2016,
+    "c3-standard-44": 2.2177,
+    "c3-standard-44-lssd": 2.2177,
+    "c3-standard-8": 0.4032,
+    "c3-standard-8-lssd": 0.4032,
+    "c3-standard-88": 4.4354,
+    "c3-standard-88-lssd": 4.4354,
+    "c3d-highcpu-16": 0.5997,
+    "c3d-highcpu-180": 6.7228,
+    "c3d-highcpu-30": 1.1205,
+    "c3d-highcpu-360": 13.4457,
+    "c3d-highcpu-4": 0.1499,
+    "c3d-highcpu-60": 2.2409,
+    "c3d-highcpu-8": 0.2998,
+    "c3d-highcpu-90": 3.3614,
+    "c3d-highmem-16": 0.9798,
+    "c3d-highmem-16-lssd": 0.9798,
+    "c3d-highmem-180": 11.0223,
+    "c3d-highmem-180-lssd": 11.0223,
+    "c3d-highmem-30": 1.8371,
+    "c3d-highmem-30-lssd": 1.8371,
+    "c3d-highmem-360": 22.0446,
+    "c3d-highmem-360-lssd": 22.0446,
+    "c3d-highmem-4": 0.2449,
+    "c3d-highmem-60": 3.6741,
+    "c3d-highmem-60-lssd": 3.6741,
+    "c3d-highmem-8": 0.4899,
+    "c3d-highmem-8-lssd": 0.4899,
+    "c3d-highmem-90": 5.5112,
+    "c3d-highmem-90-lssd": 5.5112,
+    "c3d-standard-16": 0.7264,
+    "c3d-standard-16-lssd": 0.7264,
+    "c3d-standard-180": 8.1718,
+    "c3d-standard-180-lssd": 8.1718,
+    "c3d-standard-30": 1.362,
+    "c3d-standard-30-lssd": 1.362,
+    "c3d-standard-360": 16.3436,
+    "c3d-standard-360-lssd": 16.3436,
+    "c3d-standard-4": 0.1816,
+    "c3d-standard-60": 2.7239,
+    "c3d-standard-60-lssd": 2.7239,
+    "c3d-standard-8": 0.3632,
+    "c3d-standard-8-lssd": 0.3632,
+    "c3d-standard-90": 4.0859,
+    "c3d-standard-90-lssd": 4.0859,
+    "c4-highcpu-144": 6.1237,
+    "c4-highcpu-16": 0.6804,
+    "c4-highcpu-192": 8.165,
+    "c4-highcpu-2": 0.0851,
+    "c4-highcpu-24": 1.0206,
+    "c4-highcpu-288": 12.2475,
+    "c4-highcpu-32": 1.3608,
+    "c4-highcpu-4": 0.1701,
+    "c4-highcpu-48": 2.0412,
+    "c4-highcpu-8": 0.3402,
+    "c4-highcpu-96": 4.0825,
+    "c4-highmem-144": 9.3844,
+    "c4-highmem-144-lssd": 9.3844,
+    "c4-highmem-16": 1.0427,
+    "c4-highmem-16-lssd": 1.0427,
+    "c4-highmem-192": 12.5125,
+    "c4-highmem-192-lssd": 12.5125,
+    "c4-highmem-2": 0.1284,
+    "c4-highmem-24": 1.5641,
+    "c4-highmem-24-lssd": 1.5641,
+    "c4-highmem-288": 18.7688,
+    "c4-highmem-288-lssd": 18.7688,
+    "c4-highmem-288-lssd-metal": 18.7688,
+    "c4-highmem-288-metal": 18.7688,
+    "c4-highmem-32": 2.0854,
+    "c4-highmem-32-lssd": 2.0854,
+    "c4-highmem-4": 0.2607,
+    "c4-highmem-4-lssd": 0.2607,
+    "c4-highmem-48": 3.1281,
+    "c4-highmem-48-lssd": 3.1281,
+    "c4-highmem-8": 0.5214,
+    "c4-highmem-8-lssd": 0.5214,
+    "c4-highmem-96": 6.2563,
+    "c4-highmem-96-lssd": 6.2563,
+    "c4-standard-144": 7.1161,
+    "c4-standard-144-lssd": 7.1161,
+    "c4-standard-16": 0.7907,
+    "c4-standard-16-lssd": 0.7907,
+    "c4-standard-192": 9.4882,
+    "c4-standard-192-lssd": 9.4882,
+    "c4-standard-2": 0.0969,
+    "c4-standard-24": 1.186,
+    "c4-standard-24-lssd": 1.186,
+    "c4-standard-288": 14.2322,
+    "c4-standard-288-lssd": 14.2322,
+    "c4-standard-288-lssd-metal": 14.2322,
+    "c4-standard-288-metal": 14.2322,
+    "c4-standard-32": 1.5814,
+    "c4-standard-32-lssd": 1.5814,
+    "c4-standard-4": 0.1977,
+    "c4-standard-4-lssd": 0.1977,
+    "c4-standard-48": 2.372,
+    "c4-standard-48-lssd": 2.372,
+    "c4-standard-8": 0.3953,
+    "c4-standard-8-lssd": 0.3953,
+    "c4-standard-96": 4.7441,
+    "c4-standard-96-lssd": 4.7441,
+    "c4a-highcpu-1": 0.0379,
+    "c4a-highcpu-16": 0.6061,
+    "c4a-highcpu-2": 0.0758,
+    "c4a-highcpu-32": 1.2122,
+    "c4a-highcpu-4": 0.1515,
+    "c4a-highcpu-48": 1.8182,
+    "c4a-highcpu-64": 2.4243,
+    "c4a-highcpu-72": 2.7274,
+    "c4a-highcpu-8": 0.303,
+    "c4a-highmem-1": 0.0589,
+    "c4a-highmem-16": 0.943,
+    "c4a-highmem-16-lssd": 0.943,
+    "c4a-highmem-2": 0.1179,
+    "c4a-highmem-32": 1.8861,
+    "c4a-highmem-32-lssd": 1.8861,
+    "c4a-highmem-4": 0.2358,
+    "c4a-highmem-4-lssd": 0.2358,
+    "c4a-highmem-48": 2.8291,
+    "c4a-highmem-48-lssd": 2.8291,
+    "c4a-highmem-64": 3.7722,
+    "c4a-highmem-64-lssd": 3.7722,
+    "c4a-highmem-72": 4.2437,
+    "c4a-highmem-72-lssd": 4.2437,
+    "c4a-highmem-8": 0.4715,
+    "c4a-highmem-8-lssd": 0.4715,
+    "c4a-highmem-96-metal": 5.6582,
+    "c4a-standard-1": 0.0449,
+    "c4a-standard-16": 0.7184,
+    "c4a-standard-16-lssd": 0.7184,
+    "c4a-standard-2": 0.0898,
+    "c4a-standard-32": 1.4368,
+    "c4a-standard-32-lssd": 1.4368,
+    "c4a-standard-4": 0.1796,
+    "c4a-standard-4-lssd": 0.1796,
+    "c4a-standard-48": 2.1552,
+    "c4a-standard-48-lssd": 2.1552,
+    "c4a-standard-64": 2.8736,
+    "c4a-standard-64-lssd": 2.8736,
+    "c4a-standard-72": 3.2328,
+    "c4a-standard-72-lssd": 3.2328,
+    "c4a-standard-8": 0.3592,
+    "c4a-standard-8-lssd": 0.3592,
+    "c4d-highcpu-16": 0.6281,
+    "c4d-highcpu-192": 7.5375,
+    "c4d-highcpu-2": 0.0759,
+    "c4d-highcpu-32": 1.2562,
+    "c4d-highcpu-384": 15.075,
+    "c4d-highcpu-4": 0.1553,
+    "c4d-highcpu-48": 1.8844,
+    "c4d-highcpu-64": 2.5125,
+    "c4d-highcpu-8": 0.3141,
+    "c4d-highcpu-96": 3.7687,
+    "c4d-highmem-16": 0.9637,
+    "c4d-highmem-16-lssd": 0.9637,
+    "c4d-highmem-192": 11.5644,
+    "c4d-highmem-192-lssd": 11.5644,
+    "c4d-highmem-2": 0.1178,
+    "c4d-highmem-32": 1.9274,
+    "c4d-highmem-32-lssd": 1.9274,
+    "c4d-highmem-384": 23.1288,
+    "c4d-highmem-384-lssd": 23.1288,
+    "c4d-highmem-384-metal": 23.2966,
+    "c4d-highmem-4": 0.2392,
+    "c4d-highmem-48": 2.8911,
+    "c4d-highmem-48-lssd": 2.8911,
+    "c4d-highmem-64": 3.8548,
+    "c4d-highmem-64-lssd": 3.8548,
+    "c4d-highmem-8": 0.4818,
+    "c4d-highmem-8-lssd": 0.4818,
+    "c4d-highmem-96": 5.7822,
+    "c4d-highmem-96-lssd": 5.7822,
+    "c4d-standard-16": 0.74,
+    "c4d-standard-16-lssd": 0.74,
+    "c4d-standard-192": 8.8798,
+    "c4d-standard-192-lssd": 8.8798,
+    "c4d-standard-2": 0.0899,
+    "c4d-standard-32": 1.48,
+    "c4d-standard-32-lssd": 1.48,
+    "c4d-standard-384": 17.7596,
+    "c4d-standard-384-lssd": 17.7596,
+    "c4d-standard-384-metal": 17.9274,
+    "c4d-standard-4": 0.1832,
+    "c4d-standard-48": 2.2199,
+    "c4d-standard-48-lssd": 2.2199,
+    "c4d-standard-64": 2.9599,
+    "c4d-standard-64-lssd": 2.9599,
+    "c4d-standard-8": 0.37,
+    "c4d-standard-8-lssd": 0.37,
+    "c4d-standard-96": 4.4399,
+    "c4d-standard-96-lssd": 4.4399,
+    "c4n-highcpu-16": 1.0887,
+    "c4n-highcpu-192": 13.0641,
+    "c4n-highcpu-2": 0.1361,
+    "c4n-highcpu-24": 1.633,
+    "c4n-highcpu-4": 0.2722,
+    "c4n-highcpu-48": 3.266,
+    "c4n-highcpu-8": 0.5443,
+    "c4n-highcpu-96": 6.532,
+    "c4n-highmem-16": 1.6684,
+    "c4n-highmem-16-lssd": 1.6684,
+    "c4n-highmem-192": 20.0204,
+    "c4n-highmem-192-lssd": 20.0204,
+    "c4n-highmem-2": 0.2054,
+    "c4n-highmem-24": 2.5025,
+    "c4n-highmem-24-lssd": 2.5025,
+    "c4n-highmem-4": 0.4171,
+    "c4n-highmem-4-lssd": 0.4171,
+    "c4n-highmem-48": 5.0051,
+    "c4n-highmem-48-lssd": 5.0051,
+    "c4n-highmem-8": 0.8342,
+    "c4n-highmem-8-lssd": 0.8342,
+    "c4n-highmem-96": 10.0102,
+    "c4n-highmem-96-lssd": 10.0102,
+    "c4n-standard-16": 1.2651,
+    "c4n-standard-16-lssd": 1.2651,
+    "c4n-standard-192": 15.1812,
+    "c4n-standard-192-lssd": 15.1812,
+    "c4n-standard-2": 0.155,
+    "c4n-standard-24": 1.8977,
+    "c4n-standard-24-lssd": 1.8977,
+    "c4n-standard-4": 0.3163,
+    "c4n-standard-4-lssd": 0.3163,
+    "c4n-standard-48": 3.7953,
+    "c4n-standard-48-lssd": 3.7953,
+    "c4n-standard-8": 0.6326,
+    "c4n-standard-8-lssd": 0.6326,
+    "c4n-standard-96": 7.5906,
+    "c4n-standard-96-lssd": 7.5906,
+    "e2-highcpu-16": 0.3958,
+    "e2-highcpu-2": 0.0495,
+    "e2-highcpu-32": 0.7915,
+    "e2-highcpu-4": 0.0989,
+    "e2-highcpu-8": 0.1979,
+    "e2-highmem-16": 0.7232,
+    "e2-highmem-2": 0.0904,
+    "e2-highmem-4": 0.1808,
+    "e2-highmem-8": 0.3616,
+    "e2-standard-16": 0.5361,
+    "e2-standard-2": 0.067,
+    "e2-standard-32": 1.0722,
+    "e2-standard-4": 0.134,
+    "e2-standard-8": 0.268,
+    "g2-standard-12": 1.0004,
+    "g2-standard-16": 1.1472,
+    "g2-standard-24": 2.0008,
+    "g2-standard-32": 1.7344,
+    "g2-standard-4": 0.7068,
+    "g2-standard-48": 4.0017,
+    "g2-standard-8": 0.8536,
+    "g2-standard-96": 8.0033,
+    "g4-standard-12": 1.9467,
+    "g4-standard-192": 17.9997,
+    "g4-standard-24": 2.7978,
+    "g4-standard-384": 35.9994,
+    "g4-standard-48": 4.4999,
+    "g4-standard-6": 1.5183,
+    "g4-standard-96": 8.9999,
+    "h3-standard-88": 4.9236,
+    "h4d-highmem-192": 8.8429,
+    "h4d-highmem-192-lssd": 8.8429,
+    "h4d-standard-192": 7.8538,
+    "m1-megamem-96": 10.6522,
+    "m1-ultramem-160": 25.1724,
+    "m1-ultramem-40": 6.2931,
+    "m1-ultramem-80": 12.5862,
+    "m2-hypermem-416": 59.52,
+    "m2-megamem-416": 44.5056,
+    "m2-ultramem-208": 37.2672,
+    "m2-ultramem-416": 74.5344,
+    "m3-megamem-128": 14.4096,
+    "m3-megamem-64": 7.2048,
+    "m3-ultramem-128": 24.3648,
+    "m3-ultramem-32": 6.0912,
+    "m3-ultramem-64": 12.1824,
+    "m4-hypermem-16": 1.4258,
+    "m4-hypermem-32": 2.8516,
+    "m4-hypermem-64": 5.7033,
+    "m4-megamem-112": 8.8473,
+    "m4-megamem-224": 17.6947,
+    "m4-megamem-28": 2.2118,
+    "m4-megamem-56": 4.4237,
+    "m4-ultramem-112": 15.6475,
+    "m4-ultramem-224": 31.295,
+    "m4-ultramem-56": 7.8238,
+    "m4n-hypermem-16": 2.5665,
+    "m4n-hypermem-32": 5.1329,
+    "m4n-hypermem-64": 10.2659,
+    "m4n-megamem-112": 15.9252,
+    "m4n-megamem-224": 31.8504,
+    "m4n-megamem-28": 3.9813,
+    "m4n-megamem-56": 7.9626,
+    "m4n-ultramem-112": 28.1655,
+    "m4n-ultramem-224": 56.331,
+    "m4n-ultramem-56": 14.0827,
+    "n1-highcpu-16": 0.5668,
+    "n1-highcpu-2": 0.0708,
+    "n1-highcpu-32": 1.1336,
+    "n1-highcpu-4": 0.1417,
+    "n1-highcpu-64": 2.2672,
+    "n1-highcpu-8": 0.2834,
+    "n1-highcpu-96": 3.4007,
+    "n1-highmem-16": 0.9464,
+    "n1-highmem-2": 0.1183,
+    "n1-highmem-32": 1.8928,
+    "n1-highmem-4": 0.2366,
+    "n1-highmem-64": 3.7857,
+    "n1-highmem-8": 0.4732,
+    "n1-highmem-96": 5.6785,
+    "n1-standard-1": 0.0475,
+    "n1-standard-16": 0.76,
+    "n1-standard-2": 0.095,
+    "n1-standard-32": 1.52,
+    "n1-standard-4": 0.19,
+    "n1-standard-64": 3.04,
+    "n1-standard-8": 0.38,
+    "n1-standard-96": 4.56,
+    "n2-highcpu-16": 0.5736,
+    "n2-highcpu-2": 0.0717,
+    "n2-highcpu-32": 1.1471,
+    "n2-highcpu-4": 0.1434,
+    "n2-highcpu-48": 1.7207,
+    "n2-highcpu-64": 2.2943,
+    "n2-highcpu-8": 0.2868,
+    "n2-highcpu-80": 2.8678,
+    "n2-highcpu-96": 3.4414,
+    "n2-highmem-128": 7.707,
+    "n2-highmem-16": 1.0481,
+    "n2-highmem-2": 0.131,
+    "n2-highmem-32": 2.0962,
+    "n2-highmem-4": 0.262,
+    "n2-highmem-48": 3.1443,
+    "n2-highmem-64": 4.1924,
+    "n2-highmem-8": 0.5241,
+    "n2-highmem-80": 5.2406,
+    "n2-highmem-96": 6.2887,
+    "n2-standard-128": 6.2156,
+    "n2-standard-16": 0.7769,
+    "n2-standard-2": 0.0971,
+    "n2-standard-32": 1.5539,
+    "n2-standard-4": 0.1942,
+    "n2-standard-48": 2.3308,
+    "n2-standard-64": 3.1078,
+    "n2-standard-8": 0.3885,
+    "n2-standard-80": 3.8847,
+    "n2-standard-96": 4.6617,
+    "n2d-highcpu-128": 3.9921,
+    "n2d-highcpu-16": 0.499,
+    "n2d-highcpu-2": 0.0624,
+    "n2d-highcpu-224": 6.9861,
+    "n2d-highcpu-32": 0.998,
+    "n2d-highcpu-4": 0.1248,
+    "n2d-highcpu-48": 1.497,
+    "n2d-highcpu-64": 1.996,
+    "n2d-highcpu-8": 0.2495,
+    "n2d-highcpu-80": 2.495,
+    "n2d-highcpu-96": 2.994,
+    "n2d-highmem-16": 0.9118,
+    "n2d-highmem-2": 0.114,
+    "n2d-highmem-32": 1.8237,
+    "n2d-highmem-4": 0.228,
+    "n2d-highmem-48": 2.7355,
+    "n2d-highmem-64": 3.6474,
+    "n2d-highmem-8": 0.4559,
+    "n2d-highmem-80": 4.5592,
+    "n2d-highmem-96": 5.471,
+    "n2d-standard-128": 5.4075,
+    "n2d-standard-16": 0.6759,
+    "n2d-standard-2": 0.0845,
+    "n2d-standard-224": 9.4631,
+    "n2d-standard-32": 1.3519,
+    "n2d-standard-4": 0.169,
+    "n2d-standard-48": 2.0278,
+    "n2d-standard-64": 2.7037,
+    "n2d-standard-8": 0.338,
+    "n2d-standard-80": 3.3797,
+    "n2d-standard-96": 4.0556,
+    "n4-highcpu-16": 0.6123,
+    "n4-highcpu-2": 0.0765,
+    "n4-highcpu-32": 1.2246,
+    "n4-highcpu-4": 0.1531,
+    "n4-highcpu-48": 1.837,
+    "n4-highcpu-64": 2.4493,
+    "n4-highcpu-8": 0.3062,
+    "n4-highcpu-80": 3.0616,
+    "n4-highmem-16": 0.9522,
+    "n4-highmem-2": 0.119,
+    "n4-highmem-32": 1.9043,
+    "n4-highmem-4": 0.238,
+    "n4-highmem-48": 2.8565,
+    "n4-highmem-64": 3.8086,
+    "n4-highmem-8": 0.4761,
+    "n4-highmem-80": 4.7608,
+    "n4-standard-16": 0.7256,
+    "n4-standard-2": 0.0907,
+    "n4-standard-32": 1.4512,
+    "n4-standard-4": 0.1814,
+    "n4-standard-48": 2.1768,
+    "n4-standard-64": 2.9024,
+    "n4-standard-8": 0.3628,
+    "n4-standard-80": 3.628,
+    "n4a-highcpu-1": 0.0325,
+    "n4a-highcpu-16": 0.5197,
+    "n4a-highcpu-2": 0.065,
+    "n4a-highcpu-32": 1.0394,
+    "n4a-highcpu-4": 0.1299,
+    "n4a-highcpu-48": 1.559,
+    "n4a-highcpu-64": 2.0787,
+    "n4a-highcpu-8": 0.2598,
+    "n4a-highmem-1": 0.0505,
+    "n4a-highmem-16": 0.8086,
+    "n4a-highmem-2": 0.1011,
+    "n4a-highmem-32": 1.6173,
+    "n4a-highmem-4": 0.2022,
+    "n4a-highmem-48": 2.4259,
+    "n4a-highmem-64": 3.2346,
+    "n4a-highmem-8": 0.4043,
+    "n4a-standard-1": 0.0385,
+    "n4a-standard-16": 0.616,
+    "n4a-standard-2": 0.077,
+    "n4a-standard-32": 1.232,
+    "n4a-standard-4": 0.154,
+    "n4a-standard-48": 1.848,
+    "n4a-standard-64": 2.464,
+    "n4a-standard-8": 0.308,
+    "n4d-highcpu-16": 0.5717,
+    "n4d-highcpu-2": 0.0715,
+    "n4d-highcpu-32": 1.1434,
+    "n4d-highcpu-4": 0.1429,
+    "n4d-highcpu-48": 1.715,
+    "n4d-highcpu-64": 2.2867,
+    "n4d-highcpu-8": 0.2858,
+    "n4d-highcpu-80": 2.8584,
+    "n4d-highcpu-96": 3.4301,
+    "n4d-highmem-16": 0.8894,
+    "n4d-highmem-2": 0.1112,
+    "n4d-highmem-32": 1.7789,
+    "n4d-highmem-4": 0.2224,
+    "n4d-highmem-48": 2.6683,
+    "n4d-highmem-64": 3.5578,
+    "n4d-highmem-8": 0.4447,
+    "n4d-highmem-80": 4.4472,
+    "n4d-highmem-96": 5.3366,
+    "n4d-standard-16": 0.6776,
+    "n4d-standard-2": 0.0847,
+    "n4d-standard-32": 1.3552,
+    "n4d-standard-4": 0.1694,
+    "n4d-standard-48": 2.0328,
+    "n4d-standard-64": 2.7104,
+    "n4d-standard-8": 0.3388,
+    "n4d-standard-80": 3.388,
+    "n4d-standard-96": 4.0656,
+    "t2a-standard-1": 0.0385,
+    "t2a-standard-16": 0.616,
+    "t2a-standard-2": 0.077,
+    "t2a-standard-32": 1.232,
+    "t2a-standard-4": 0.154,
+    "t2a-standard-48": 1.848,
+    "t2a-standard-8": 0.308,
+    "t2d-standard-1": 0.0422,
+    "t2d-standard-16": 0.6759,
+    "t2d-standard-2": 0.0845,
+    "t2d-standard-32": 1.3519,
+    "t2d-standard-4": 0.169,
+    "t2d-standard-48": 2.0278,
+    "t2d-standard-60": 2.5348,
+    "t2d-standard-8": 0.338,
+    "z3-highmem-14-standardlssd": 1.4405,
+    "z3-highmem-16-highlssd": 1.6463,
+    "z3-highmem-176-standardlssd": 18.1096,
+    "z3-highmem-192-highlssd-metal": 19.7559,
+    "z3-highmem-22-highlssd": 2.2637,
+    "z3-highmem-22-standardlssd": 2.2637,
+    "z3-highmem-32-highlssd": 3.2927,
+    "z3-highmem-44-highlssd": 4.5274,
+    "z3-highmem-44-standardlssd": 4.5274,
+    "z3-highmem-8-highlssd": 0.8232,
+    "z3-highmem-88-highlssd": 9.0548,
+    "z3-highmem-88-standardlssd": 9.0548,
+    "z4m-highmem-16": 1.0348,
+    "z4m-highmem-192": 12.5125,
+    "z4m-highmem-192-metal": 12.7016,
+    "z4m-highmem-32": 2.0697,
+    "z4m-highmem-48": 3.1045
+  },
+  "spot": {
+    "a2-highgpu-1g": {
+      "": 2.204
+    },
+    "a2-highgpu-2g": {
+      "": 4.408
+    },
+    "a2-highgpu-4g": {
+      "": 8.816
+    },
+    "a2-highgpu-8g": {
+      "": 17.6321
+    },
+    "a2-megagpu-16g": {
+      "": 33.443
+    },
+    "a2-ultragpu-1g": {
+      "": 3.0166
+    },
+    "a2-ultragpu-2g": {
+      "": 6.0332
+    },
+    "a2-ultragpu-4g": {
+      "": 12.0663
+    },
+    "a2-ultragpu-8g": {
+      "": 24.1326
+    },
+    "a3-edgegpu-8g": {
+      "": 52.3076
+    },
+    "a3-edgegpu-8g-nolssd": {
+      "": 52.3076
+    },
+    "a3-highgpu-1g": {
+      "": 6.5384
+    },
+    "a3-highgpu-2g": {
+      "": 13.0769
+    },
+    "a3-highgpu-4g": {
+      "": 26.1538
+    },
+    "a3-highgpu-8g": {
+      "": 52.3076
+    },
+    "a3-megagpu-8g": {
+      "": 49.7169
+    },
+    "a3-ultragpu-8g": {
+      "": 50.0854
+    },
+    "a3-ultragpu-8g-nolssd": {
+      "": 50.0854
+    },
+    "c2-standard-16": {
+      "": 0.3671
+    },
+    "c2-standard-30": {
+      "": 0.6884
+    },
+    "c2-standard-4": {
+      "": 0.0918
+    },
+    "c2-standard-60": {
+      "": 1.3768
+    },
+    "c2-standard-8": {
+      "": 0.1836
+    },
+    "c2d-highcpu-112": {
+      "": 2.0093
+    },
+    "c2d-highcpu-16": {
+      "": 0.287
+    },
+    "c2d-highcpu-2": {
+      "": 0.0359
+    },
+    "c2d-highcpu-32": {
+      "": 0.5741
+    },
+    "c2d-highcpu-4": {
+      "": 0.0718
+    },
+    "c2d-highcpu-56": {
+      "": 1.0046
+    },
+    "c2d-highcpu-8": {
+      "": 0.1435
+    },
+    "c2d-highmem-112": {
+      "": 3.2827
+    },
+    "c2d-highmem-16": {
+      "": 0.469
+    },
+    "c2d-highmem-2": {
+      "": 0.0586
+    },
+    "c2d-highmem-32": {
+      "": 0.9379
+    },
+    "c2d-highmem-4": {
+      "": 0.1172
+    },
+    "c2d-highmem-56": {
+      "": 1.6414
+    },
+    "c2d-highmem-8": {
+      "": 0.2345
+    },
+    "c2d-standard-112": {
+      "": 2.4338
+    },
+    "c2d-standard-16": {
+      "": 0.3477
+    },
+    "c2d-standard-2": {
+      "": 0.0435
+    },
+    "c2d-standard-32": {
+      "": 0.6954
+    },
+    "c2d-standard-4": {
+      "": 0.0869
+    },
+    "c2d-standard-56": {
+      "": 1.2169
+    },
+    "c2d-standard-8": {
+      "": 0.1738
+    },
+    "c3-highcpu-176": {
+      "": 2.652
+    },
+    "c3-highcpu-192-metal": {
+      "": 3.0715
+    },
+    "c3-highcpu-22": {
+      "": 0.3315
+    },
+    "c3-highcpu-4": {
+      "": 0.0603
+    },
+    "c3-highcpu-44": {
+      "": 0.663
+    },
+    "c3-highcpu-8": {
+      "": 0.1205
+    },
+    "c3-highcpu-88": {
+      "": 1.326
+    },
+    "c3-highmem-176": {
+      "": 4.124
+    },
+    "c3-highmem-192-metal": {
+      "": 4.4989
+    },
+    "c3-highmem-22": {
+      "": 0.5155
+    },
+    "c3-highmem-4": {
+      "": 0.0937
+    },
+    "c3-highmem-44": {
+      "": 1.031
+    },
+    "c3-highmem-8": {
+      "": 0.1875
+    },
+    "c3-highmem-88": {
+      "": 2.062
+    },
+    "c3-standard-176": {
+      "": 3.1427
+    },
+    "c3-standard-176-lssd": {
+      "": 3.1427
+    },
+    "c3-standard-192-metal": {
+      "": 3.4284
+    },
+    "c3-standard-22": {
+      "": 0.3928
+    },
+    "c3-standard-22-lssd": {
+      "": 0.3928
+    },
+    "c3-standard-4": {
+      "": 0.0714
+    },
+    "c3-standard-4-lssd": {
+      "": 0.0714
+    },
+    "c3-standard-44": {
+      "": 0.7857
+    },
+    "c3-standard-44-lssd": {
+      "": 0.7857
+    },
+    "c3-standard-8": {
+      "": 0.1428
+    },
+    "c3-standard-8-lssd": {
+      "": 0.1428
+    },
+    "c3-standard-88": {
+      "": 1.5713
+    },
+    "c3-standard-88-lssd": {
+      "": 1.5713
+    },
+    "c3d-highcpu-16": {
+      "": 0.1439
+    },
+    "c3d-highcpu-180": {
+      "": 1.6136
+    },
+    "c3d-highcpu-30": {
+      "": 0.2689
+    },
+    "c3d-highcpu-360": {
+      "": 3.2271
+    },
+    "c3d-highcpu-4": {
+      "": 0.036
+    },
+    "c3d-highcpu-60": {
+      "": 0.5379
+    },
+    "c3d-highcpu-8": {
+      "": 0.072
+    },
+    "c3d-highcpu-90": {
+      "": 0.8068
+    },
+    "c3d-highmem-16": {
+      "": 0.2354
+    },
+    "c3d-highmem-16-lssd": {
+      "": 0.2354
+    },
+    "c3d-highmem-180": {
+      "": 2.6485
+    },
+    "c3d-highmem-180-lssd": {
+      "": 2.6485
+    },
+    "c3d-highmem-30": {
+      "": 0.4414
+    },
+    "c3d-highmem-30-lssd": {
+      "": 0.4414
+    },
+    "c3d-highmem-360": {
+      "": 5.297
+    },
+    "c3d-highmem-360-lssd": {
+      "": 5.297
+    },
+    "c3d-highmem-4": {
+      "": 0.0589
+    },
+    "c3d-highmem-60": {
+      "": 0.8828
+    },
+    "c3d-highmem-60-lssd": {
+      "": 0.8828
+    },
+    "c3d-highmem-8": {
+      "": 0.1177
+    },
+    "c3d-highmem-8-lssd": {
+      "": 0.1177
+    },
+    "c3d-highmem-90": {
+      "": 1.3243
+    },
+    "c3d-highmem-90-lssd": {
+      "": 1.3243
+    },
+    "c3d-standard-16": {
+      "": 0.1744
+    },
+    "c3d-standard-16-lssd": {
+      "": 0.1744
+    },
+    "c3d-standard-180": {
+      "": 1.9624
+    },
+    "c3d-standard-180-lssd": {
+      "": 1.9624
+    },
+    "c3d-standard-30": {
+      "": 0.3271
+    },
+    "c3d-standard-30-lssd": {
+      "": 0.3271
+    },
+    "c3d-standard-360": {
+      "": 3.9247
+    },
+    "c3d-standard-360-lssd": {
+      "": 3.9247
+    },
+    "c3d-standard-4": {
+      "": 0.0436
+    },
+    "c3d-standard-60": {
+      "": 0.6541
+    },
+    "c3d-standard-60-lssd": {
+      "": 0.6541
+    },
+    "c3d-standard-8": {
+      "": 0.0872
+    },
+    "c3d-standard-8-lssd": {
+      "": 0.0872
+    },
+    "c3d-standard-90": {
+      "": 0.9812
+    },
+    "c3d-standard-90-lssd": {
+      "": 0.9812
+    },
+    "c4-highcpu-144": {
+      "": 3.6654
+    },
+    "c4-highcpu-16": {
+      "": 0.4073
+    },
+    "c4-highcpu-192": {
+      "": 4.8872
+    },
+    "c4-highcpu-2": {
+      "": 0.0509
+    },
+    "c4-highcpu-24": {
+      "": 0.6109
+    },
+    "c4-highcpu-288": {
+      "": 7.3308
+    },
+    "c4-highcpu-32": {
+      "": 0.8145
+    },
+    "c4-highcpu-4": {
+      "": 0.1018
+    },
+    "c4-highcpu-48": {
+      "": 1.2218
+    },
+    "c4-highcpu-8": {
+      "": 0.2036
+    },
+    "c4-highcpu-96": {
+      "": 2.4436
+    },
+    "c4-highmem-144": {
+      "": 5.617
+    },
+    "c4-highmem-144-lssd": {
+      "": 5.617
+    },
+    "c4-highmem-16": {
+      "": 0.6241
+    },
+    "c4-highmem-16-lssd": {
+      "": 0.6241
+    },
+    "c4-highmem-192": {
+      "": 7.4893
+    },
+    "c4-highmem-192-lssd": {
+      "": 7.4893
+    },
+    "c4-highmem-2": {
+      "": 0.0768
+    },
+    "c4-highmem-24": {
+      "": 0.9362
+    },
+    "c4-highmem-24-lssd": {
+      "": 0.9362
+    },
+    "c4-highmem-288": {
+      "": 11.2339
+    },
+    "c4-highmem-288-lssd": {
+      "": 11.2339
+    },
+    "c4-highmem-288-lssd-metal": {
+      "": 11.2339
+    },
+    "c4-highmem-288-metal": {
+      "": 11.2339
+    },
+    "c4-highmem-32": {
+      "": 1.2482
+    },
+    "c4-highmem-32-lssd": {
+      "": 1.2482
+    },
+    "c4-highmem-4": {
+      "": 0.156
+    },
+    "c4-highmem-4-lssd": {
+      "": 0.156
+    },
+    "c4-highmem-48": {
+      "": 1.8723
+    },
+    "c4-highmem-48-lssd": {
+      "": 1.8723
+    },
+    "c4-highmem-8": {
+      "": 0.3121
+    },
+    "c4-highmem-8-lssd": {
+      "": 0.3121
+    },
+    "c4-highmem-96": {
+      "": 3.7446
+    },
+    "c4-highmem-96-lssd": {
+      "": 3.7446
+    },
+    "c4-standard-144": {
+      "": 4.2593
+    },
+    "c4-standard-144-lssd": {
+      "": 4.2593
+    },
+    "c4-standard-16": {
+      "": 0.4733
+    },
+    "c4-standard-16-lssd": {
+      "": 0.4733
+    },
+    "c4-standard-192": {
+      "": 5.6791
+    },
+    "c4-standard-192-lssd": {
+      "": 5.6791
+    },
+    "c4-standard-2": {
+      "": 0.058
+    },
+    "c4-standard-24": {
+      "": 0.7099
+    },
+    "c4-standard-24-lssd": {
+      "": 0.7099
+    },
+    "c4-standard-288": {
+      "": 8.5187
+    },
+    "c4-standard-288-lssd": {
+      "": 8.5187
+    },
+    "c4-standard-288-lssd-metal": {
+      "": 8.5187
+    },
+    "c4-standard-288-metal": {
+      "": 8.5187
+    },
+    "c4-standard-32": {
+      "": 0.9465
+    },
+    "c4-standard-32-lssd": {
+      "": 0.9465
+    },
+    "c4-standard-4": {
+      "": 0.1183
+    },
+    "c4-standard-4-lssd": {
+      "": 0.1183
+    },
+    "c4-standard-48": {
+      "": 1.4198
+    },
+    "c4-standard-48-lssd": {
+      "": 1.4198
+    },
+    "c4-standard-8": {
+      "": 0.2366
+    },
+    "c4-standard-8-lssd": {
+      "": 0.2366
+    },
+    "c4-standard-96": {
+      "": 2.8396
+    },
+    "c4-standard-96-lssd": {
+      "": 2.8396
+    },
+    "c4a-highcpu-1": {
+      "": 0.0226
+    },
+    "c4a-highcpu-16": {
+      "": 0.3615
+    },
+    "c4a-highcpu-2": {
+      "": 0.0452
+    },
+    "c4a-highcpu-32": {
+      "": 0.7229
+    },
+    "c4a-highcpu-4": {
+      "": 0.0904
+    },
+    "c4a-highcpu-48": {
+      "": 1.0844
+    },
+    "c4a-highcpu-64": {
+      "": 1.4459
+    },
+    "c4a-highcpu-72": {
+      "": 1.6266
+    },
+    "c4a-highcpu-8": {
+      "": 0.1807
+    },
+    "c4a-highmem-1": {
+      "": 0.0352
+    },
+    "c4a-highmem-16": {
+      "": 0.5627
+    },
+    "c4a-highmem-16-lssd": {
+      "": 0.5627
+    },
+    "c4a-highmem-2": {
+      "": 0.0703
+    },
+    "c4a-highmem-32": {
+      "": 1.1254
+    },
+    "c4a-highmem-32-lssd": {
+      "": 1.1254
+    },
+    "c4a-highmem-4": {
+      "": 0.1407
+    },
+    "c4a-highmem-4-lssd": {
+      "": 0.1407
+    },
+    "c4a-highmem-48": {
+      "": 1.6881
+    },
+    "c4a-highmem-48-lssd": {
+      "": 1.6881
+    },
+    "c4a-highmem-64": {
+      "": 2.2508
+    },
+    "c4a-highmem-64-lssd": {
+      "": 2.2508
+    },
+    "c4a-highmem-72": {
+      "": 2.5321
+    },
+    "c4a-highmem-72-lssd": {
+      "": 2.5321
+    },
+    "c4a-highmem-8": {
+      "": 0.2813
+    },
+    "c4a-highmem-8-lssd": {
+      "": 0.2813
+    },
+    "c4a-highmem-96-metal": {
+      "": 3.3761
+    },
+    "c4a-standard-1": {
+      "": 0.0268
+    },
+    "c4a-standard-16": {
+      "": 0.4285
+    },
+    "c4a-standard-16-lssd": {
+      "": 0.4285
+    },
+    "c4a-standard-2": {
+      "": 0.0536
+    },
+    "c4a-standard-32": {
+      "": 0.8571
+    },
+    "c4a-standard-32-lssd": {
+      "": 0.8571
+    },
+    "c4a-standard-4": {
+      "": 0.1071
+    },
+    "c4a-standard-4-lssd": {
+      "": 0.1071
+    },
+    "c4a-standard-48": {
+      "": 1.2856
+    },
+    "c4a-standard-48-lssd": {
+      "": 1.2856
+    },
+    "c4a-standard-64": {
+      "": 1.7142
+    },
+    "c4a-standard-64-lssd": {
+      "": 1.7142
+    },
+    "c4a-standard-72": {
+      "": 1.9284
+    },
+    "c4a-standard-72-lssd": {
+      "": 1.9284
+    },
+    "c4a-standard-8": {
+      "": 0.2143
+    },
+    "c4a-standard-8-lssd": {
+      "": 0.2143
+    },
+    "c4d-highcpu-16": {
+      "": 0.2776
+    },
+    "c4d-highcpu-192": {
+      "": 3.331
+    },
+    "c4d-highcpu-2": {
+      "": 0.0335
+    },
+    "c4d-highcpu-32": {
+      "": 0.5552
+    },
+    "c4d-highcpu-384": {
+      "": 6.6619
+    },
+    "c4d-highcpu-4": {
+      "": 0.0686
+    },
+    "c4d-highcpu-48": {
+      "": 0.8327
+    },
+    "c4d-highcpu-64": {
+      "": 1.1103
+    },
+    "c4d-highcpu-8": {
+      "": 0.1388
+    },
+    "c4d-highcpu-96": {
+      "": 1.6655
+    },
+    "c4d-highmem-16": {
+      "": 0.426
+    },
+    "c4d-highmem-16-lssd": {
+      "": 0.426
+    },
+    "c4d-highmem-192": {
+      "": 5.112
+    },
+    "c4d-highmem-192-lssd": {
+      "": 5.112
+    },
+    "c4d-highmem-2": {
+      "": 0.0521
+    },
+    "c4d-highmem-32": {
+      "": 0.852
+    },
+    "c4d-highmem-32-lssd": {
+      "": 0.852
+    },
+    "c4d-highmem-384": {
+      "": 10.2239
+    },
+    "c4d-highmem-384-lssd": {
+      "": 10.2239
+    },
+    "c4d-highmem-384-metal": {
+      "": 10.2981
+    },
+    "c4d-highmem-4": {
+      "": 0.1057
+    },
+    "c4d-highmem-48": {
+      "": 1.278
+    },
+    "c4d-highmem-48-lssd": {
+      "": 1.278
+    },
+    "c4d-highmem-64": {
+      "": 1.704
+    },
+    "c4d-highmem-64-lssd": {
+      "": 1.704
+    },
+    "c4d-highmem-8": {
+      "": 0.213
+    },
+    "c4d-highmem-8-lssd": {
+      "": 0.213
+    },
+    "c4d-highmem-96": {
+      "": 2.556
+    },
+    "c4d-highmem-96-lssd": {
+      "": 2.556
+    },
+    "c4d-standard-16": {
+      "": 0.3271
+    },
+    "c4d-standard-16-lssd": {
+      "": 0.3271
+    },
+    "c4d-standard-192": {
+      "": 3.9246
+    },
+    "c4d-standard-192-lssd": {
+      "": 3.9246
+    },
+    "c4d-standard-2": {
+      "": 0.0397
+    },
+    "c4d-standard-32": {
+      "": 0.6541
+    },
+    "c4d-standard-32-lssd": {
+      "": 0.6541
+    },
+    "c4d-standard-384": {
+      "": 7.8492
+    },
+    "c4d-standard-384-lssd": {
+      "": 7.8492
+    },
+    "c4d-standard-384-metal": {
+      "": 7.9235
+    },
+    "c4d-standard-4": {
+      "": 0.081
+    },
+    "c4d-standard-48": {
+      "": 0.9812
+    },
+    "c4d-standard-48-lssd": {
+      "": 0.9812
+    },
+    "c4d-standard-64": {
+      "": 1.3082
+    },
+    "c4d-standard-64-lssd": {
+      "": 1.3082
+    },
+    "c4d-standard-8": {
+      "": 0.1635
+    },
+    "c4d-standard-8-lssd": {
+      "": 0.1635
+    },
+    "c4d-standard-96": {
+      "": 1.9623
+    },
+    "c4d-standard-96-lssd": {
+      "": 1.9623
+    },
+    "c4n-highcpu-16": {
+      "": 0.4137
+    },
+    "c4n-highcpu-192": {
+      "": 4.9647
+    },
+    "c4n-highcpu-2": {
+      "": 0.0517
+    },
+    "c4n-highcpu-24": {
+      "": 0.6206
+    },
+    "c4n-highcpu-4": {
+      "": 0.1034
+    },
+    "c4n-highcpu-48": {
+      "": 1.2412
+    },
+    "c4n-highcpu-8": {
+      "": 0.2069
+    },
+    "c4n-highcpu-96": {
+      "": 2.4824
+    },
+    "c4n-highmem-16": {
+      "": 0.634
+    },
+    "c4n-highmem-16-lssd": {
+      "": 0.634
+    },
+    "c4n-highmem-192": {
+      "": 7.6077
+    },
+    "c4n-highmem-192-lssd": {
+      "": 7.6077
+    },
+    "c4n-highmem-2": {
+      "": 0.0781
+    },
+    "c4n-highmem-24": {
+      "": 0.951
+    },
+    "c4n-highmem-24-lssd": {
+      "": 0.951
+    },
+    "c4n-highmem-4": {
+      "": 0.1585
+    },
+    "c4n-highmem-4-lssd": {
+      "": 0.1585
+    },
+    "c4n-highmem-48": {
+      "": 1.9019
+    },
+    "c4n-highmem-48-lssd": {
+      "": 1.9019
+    },
+    "c4n-highmem-8": {
+      "": 0.317
+    },
+    "c4n-highmem-8-lssd": {
+      "": 0.317
+    },
+    "c4n-highmem-96": {
+      "": 3.8039
+    },
+    "c4n-highmem-96-lssd": {
+      "": 3.8039
+    },
+    "c4n-standard-16": {
+      "": 0.4808
+    },
+    "c4n-standard-16-lssd": {
+      "": 0.4808
+    },
+    "c4n-standard-192": {
+      "": 5.7691
+    },
+    "c4n-standard-192-lssd": {
+      "": 5.7691
+    },
+    "c4n-standard-2": {
+      "": 0.0589
+    },
+    "c4n-standard-24": {
+      "": 0.7211
+    },
+    "c4n-standard-24-lssd": {
+      "": 0.7211
+    },
+    "c4n-standard-4": {
+      "": 0.1202
+    },
+    "c4n-standard-4-lssd": {
+      "": 0.1202
+    },
+    "c4n-standard-48": {
+      "": 1.4423
+    },
+    "c4n-standard-48-lssd": {
+      "": 1.4423
+    },
+    "c4n-standard-8": {
+      "": 0.2404
+    },
+    "c4n-standard-8-lssd": {
+      "": 0.2404
+    },
+    "c4n-standard-96": {
+      "": 2.8846
+    },
+    "c4n-standard-96-lssd": {
+      "": 2.8846
+    },
+    "e2-highcpu-16": {
+      "": 0.2375
+    },
+    "e2-highcpu-2": {
+      "": 0.0297
+    },
+    "e2-highcpu-32": {
+      "": 0.475
+    },
+    "e2-highcpu-4": {
+      "": 0.0594
+    },
+    "e2-highcpu-8": {
+      "": 0.1188
+    },
+    "e2-highmem-16": {
+      "": 0.434
+    },
+    "e2-highmem-2": {
+      "": 0.0542
+    },
+    "e2-highmem-4": {
+      "": 0.1085
+    },
+    "e2-highmem-8": {
+      "": 0.217
+    },
+    "e2-standard-16": {
+      "": 0.3217
+    },
+    "e2-standard-2": {
+      "": 0.0402
+    },
+    "e2-standard-32": {
+      "": 0.6434
+    },
+    "e2-standard-4": {
+      "": 0.0804
+    },
+    "e2-standard-8": {
+      "": 0.1608
+    },
+    "g2-standard-12": {
+      "": 0.5986
+    },
+    "g2-standard-16": {
+      "": 0.6865
+    },
+    "g2-standard-24": {
+      "": 1.1973
+    },
+    "g2-standard-32": {
+      "": 1.0377
+    },
+    "g2-standard-4": {
+      "": 0.423
+    },
+    "g2-standard-48": {
+      "": 2.3946
+    },
+    "g2-standard-8": {
+      "": 0.5108
+    },
+    "g2-standard-96": {
+      "": 4.7892
+    },
+    "g4-standard-12": {
+      "": 0.7849
+    },
+    "g4-standard-192": {
+      "": 6.9515
+    },
+    "g4-standard-24": {
+      "": 1.1025
+    },
+    "g4-standard-384": {
+      "": 13.903
+    },
+    "g4-standard-48": {
+      "": 1.7379
+    },
+    "g4-standard-6": {
+      "": 0.6249
+    },
+    "g4-standard-96": {
+      "": 3.4758
+    },
+    "h3-standard-88": {
+      "": 2.6027
+    },
+    "h4d-highmem-192": {
+      "": 4.3011
+    },
+    "h4d-highmem-192-lssd": {
+      "": 4.3011
+    },
+    "h4d-standard-192": {
+      "": 3.8203
+    },
+    "m1-megamem-96": {
+      "": 1.4768
+    },
+    "m1-ultramem-160": {
+      "": 3.4883
+    },
+    "m1-ultramem-40": {
+      "": 0.8721
+    },
+    "m1-ultramem-80": {
+      "": 1.7441
+    },
+    "m2-hypermem-416": {
+      "": 8.2488
+    },
+    "m2-megamem-416": {
+      "": 6.1704
+    },
+    "m2-ultramem-208": {
+      "": 5.1636
+    },
+    "m2-ultramem-416": {
+      "": 10.3273
+    },
+    "m3-megamem-128": {
+      "": 5.7062
+    },
+    "m3-megamem-64": {
+      "": 2.8531
+    },
+    "m3-ultramem-128": {
+      "": 9.6473
+    },
+    "m3-ultramem-32": {
+      "": 2.4118
+    },
+    "m3-ultramem-64": {
+      "": 4.8236
+    },
+    "m4-hypermem-16": {
+      "": 0.8554
+    },
+    "m4-hypermem-32": {
+      "": 1.7108
+    },
+    "m4-hypermem-64": {
+      "": 3.4215
+    },
+    "m4-megamem-112": {
+      "": 5.3076
+    },
+    "m4-megamem-224": {
+      "": 10.6152
+    },
+    "m4-megamem-28": {
+      "": 1.3269
+    },
+    "m4-megamem-56": {
+      "": 2.6538
+    },
+    "m4-ultramem-112": {
+      "": 9.3877
+    },
+    "m4-ultramem-224": {
+      "": 18.7754
+    },
+    "m4-ultramem-56": {
+      "": 4.6939
+    },
+    "m4n-hypermem-16": {
+      "": 1.0266
+    },
+    "m4n-hypermem-32": {
+      "": 2.0532
+    },
+    "m4n-hypermem-64": {
+      "": 4.1063
+    },
+    "m4n-megamem-112": {
+      "": 6.3701
+    },
+    "m4n-megamem-224": {
+      "": 12.7402
+    },
+    "m4n-megamem-28": {
+      "": 1.5925
+    },
+    "m4n-megamem-56": {
+      "": 3.185
+    },
+    "m4n-ultramem-112": {
+      "": 11.2662
+    },
+    "m4n-ultramem-224": {
+      "": 22.5324
+    },
+    "m4n-ultramem-56": {
+      "": 5.6331
+    },
+    "n1-highcpu-16": {
+      "": 0.3044
+    },
+    "n1-highcpu-2": {
+      "": 0.0381
+    },
+    "n1-highcpu-32": {
+      "": 0.6089
+    },
+    "n1-highcpu-4": {
+      "": 0.0761
+    },
+    "n1-highcpu-64": {
+      "": 1.2178
+    },
+    "n1-highcpu-8": {
+      "": 0.1522
+    },
+    "n1-highcpu-96": {
+      "": 1.8266
+    },
+    "n1-highmem-16": {
+      "": 0.5083
+    },
+    "n1-highmem-2": {
+      "": 0.0635
+    },
+    "n1-highmem-32": {
+      "": 1.0166
+    },
+    "n1-highmem-4": {
+      "": 0.1271
+    },
+    "n1-highmem-64": {
+      "": 2.0331
+    },
+    "n1-highmem-8": {
+      "": 0.2541
+    },
+    "n1-highmem-96": {
+      "": 3.0497
+    },
+    "n1-standard-1": {
+      "": 0.0255
+    },
+    "n1-standard-16": {
+      "": 0.4082
+    },
+    "n1-standard-2": {
+      "": 0.051
+    },
+    "n1-standard-32": {
+      "": 0.8164
+    },
+    "n1-standard-4": {
+      "": 0.102
+    },
+    "n1-standard-64": {
+      "": 1.6327
+    },
+    "n1-standard-8": {
+      "": 0.2041
+    },
+    "n1-standard-96": {
+      "": 2.4491
+    },
+    "n2-highcpu-16": {
+      "": 0.344
+    },
+    "n2-highcpu-2": {
+      "": 0.043
+    },
+    "n2-highcpu-32": {
+      "": 0.6881
+    },
+    "n2-highcpu-4": {
+      "": 0.086
+    },
+    "n2-highcpu-48": {
+      "": 1.0321
+    },
+    "n2-highcpu-64": {
+      "": 1.3761
+    },
+    "n2-highcpu-8": {
+      "": 0.172
+    },
+    "n2-highcpu-80": {
+      "": 1.7202
+    },
+    "n2-highcpu-96": {
+      "": 2.0642
+    },
+    "n2-highmem-128": {
+      "": 4.6232
+    },
+    "n2-highmem-16": {
+      "": 0.6287
+    },
+    "n2-highmem-2": {
+      "": 0.0786
+    },
+    "n2-highmem-32": {
+      "": 1.2575
+    },
+    "n2-highmem-4": {
+      "": 0.1572
+    },
+    "n2-highmem-48": {
+      "": 1.8862
+    },
+    "n2-highmem-64": {
+      "": 2.5149
+    },
+    "n2-highmem-8": {
+      "": 0.3144
+    },
+    "n2-highmem-80": {
+      "": 3.1437
+    },
+    "n2-highmem-96": {
+      "": 3.7724
+    },
+    "n2-standard-128": {
+      "": 3.7284
+    },
+    "n2-standard-16": {
+      "": 0.466
+    },
+    "n2-standard-2": {
+      "": 0.0583
+    },
+    "n2-standard-32": {
+      "": 0.9321
+    },
+    "n2-standard-4": {
+      "": 0.1165
+    },
+    "n2-standard-48": {
+      "": 1.3981
+    },
+    "n2-standard-64": {
+      "": 1.8642
+    },
+    "n2-standard-8": {
+      "": 0.233
+    },
+    "n2-standard-80": {
+      "": 2.3302
+    },
+    "n2-standard-96": {
+      "": 2.7963
+    },
+    "n2d-highcpu-128": {
+      "": 2.2193
+    },
+    "n2d-highcpu-16": {
+      "": 0.2774
+    },
+    "n2d-highcpu-2": {
+      "": 0.0347
+    },
+    "n2d-highcpu-224": {
+      "": 3.8837
+    },
+    "n2d-highcpu-32": {
+      "": 0.5548
+    },
+    "n2d-highcpu-4": {
+      "": 0.0694
+    },
+    "n2d-highcpu-48": {
+      "": 0.8322
+    },
+    "n2d-highcpu-64": {
+      "": 1.1096
+    },
+    "n2d-highcpu-8": {
+      "": 0.1387
+    },
+    "n2d-highcpu-80": {
+      "": 1.387
+    },
+    "n2d-highcpu-96": {
+      "": 1.6644
+    },
+    "n2d-highmem-16": {
+      "": 0.5068
+    },
+    "n2d-highmem-2": {
+      "": 0.0633
+    },
+    "n2d-highmem-32": {
+      "": 1.0136
+    },
+    "n2d-highmem-4": {
+      "": 0.1267
+    },
+    "n2d-highmem-48": {
+      "": 1.5204
+    },
+    "n2d-highmem-64": {
+      "": 2.0271
+    },
+    "n2d-highmem-8": {
+      "": 0.2534
+    },
+    "n2d-highmem-80": {
+      "": 2.5339
+    },
+    "n2d-highmem-96": {
+      "": 3.0407
+    },
+    "n2d-standard-128": {
+      "": 3.0057
+    },
+    "n2d-standard-16": {
+      "": 0.3757
+    },
+    "n2d-standard-2": {
+      "": 0.047
+    },
+    "n2d-standard-224": {
+      "": 5.26
+    },
+    "n2d-standard-32": {
+      "": 0.7514
+    },
+    "n2d-standard-4": {
+      "": 0.0939
+    },
+    "n2d-standard-48": {
+      "": 1.1271
+    },
+    "n2d-standard-64": {
+      "": 1.5028
+    },
+    "n2d-standard-8": {
+      "": 0.1879
+    },
+    "n2d-standard-80": {
+      "": 1.8786
+    },
+    "n2d-standard-96": {
+      "": 2.2543
+    },
+    "n4-highcpu-16": {
+      "": 0.3489
+    },
+    "n4-highcpu-2": {
+      "": 0.0436
+    },
+    "n4-highcpu-32": {
+      "": 0.6978
+    },
+    "n4-highcpu-4": {
+      "": 0.0872
+    },
+    "n4-highcpu-48": {
+      "": 1.0467
+    },
+    "n4-highcpu-64": {
+      "": 1.3956
+    },
+    "n4-highcpu-8": {
+      "": 0.1744
+    },
+    "n4-highcpu-80": {
+      "": 1.7445
+    },
+    "n4-highmem-16": {
+      "": 0.5426
+    },
+    "n4-highmem-2": {
+      "": 0.0678
+    },
+    "n4-highmem-32": {
+      "": 1.0852
+    },
+    "n4-highmem-4": {
+      "": 0.1357
+    },
+    "n4-highmem-48": {
+      "": 1.6279
+    },
+    "n4-highmem-64": {
+      "": 2.1705
+    },
+    "n4-highmem-8": {
+      "": 0.2713
+    },
+    "n4-highmem-80": {
+      "": 2.7131
+    },
+    "n4-standard-16": {
+      "": 0.4135
+    },
+    "n4-standard-2": {
+      "": 0.0517
+    },
+    "n4-standard-32": {
+      "": 0.8269
+    },
+    "n4-standard-4": {
+      "": 0.1034
+    },
+    "n4-standard-48": {
+      "": 1.2404
+    },
+    "n4-standard-64": {
+      "": 1.6539
+    },
+    "n4-standard-8": {
+      "": 0.2067
+    },
+    "n4-standard-80": {
+      "": 2.0674
+    },
+    "n4a-highcpu-1": {
+      "": 0.0105
+    },
+    "n4a-highcpu-16": {
+      "": 0.1687
+    },
+    "n4a-highcpu-2": {
+      "": 0.0211
+    },
+    "n4a-highcpu-32": {
+      "": 0.3375
+    },
+    "n4a-highcpu-4": {
+      "": 0.0422
+    },
+    "n4a-highcpu-48": {
+      "": 0.5062
+    },
+    "n4a-highcpu-64": {
+      "": 0.6749
+    },
+    "n4a-highcpu-8": {
+      "": 0.0844
+    },
+    "n4a-highmem-1": {
+      "": 0.0164
+    },
+    "n4a-highmem-16": {
+      "": 0.2626
+    },
+    "n4a-highmem-2": {
+      "": 0.0328
+    },
+    "n4a-highmem-32": {
+      "": 0.5252
+    },
+    "n4a-highmem-4": {
+      "": 0.0657
+    },
+    "n4a-highmem-48": {
+      "": 0.7879
+    },
+    "n4a-highmem-64": {
+      "": 1.0505
+    },
+    "n4a-highmem-8": {
+      "": 0.1313
+    },
+    "n4a-standard-1": {
+      "": 0.0125
+    },
+    "n4a-standard-16": {
+      "": 0.2
+    },
+    "n4a-standard-2": {
+      "": 0.025
+    },
+    "n4a-standard-32": {
+      "": 0.4001
+    },
+    "n4a-standard-4": {
+      "": 0.05
+    },
+    "n4a-standard-48": {
+      "": 0.6001
+    },
+    "n4a-standard-64": {
+      "": 0.8001
+    },
+    "n4a-standard-8": {
+      "": 0.1
+    },
+    "n4d-highcpu-16": {
+      "": 0.342
+    },
+    "n4d-highcpu-2": {
+      "": 0.0427
+    },
+    "n4d-highcpu-32": {
+      "": 0.6839
+    },
+    "n4d-highcpu-4": {
+      "": 0.0855
+    },
+    "n4d-highcpu-48": {
+      "": 1.0259
+    },
+    "n4d-highcpu-64": {
+      "": 1.3678
+    },
+    "n4d-highcpu-8": {
+      "": 0.171
+    },
+    "n4d-highcpu-80": {
+      "": 1.7098
+    },
+    "n4d-highcpu-96": {
+      "": 2.0517
+    },
+    "n4d-highmem-16": {
+      "": 0.5321
+    },
+    "n4d-highmem-2": {
+      "": 0.0665
+    },
+    "n4d-highmem-32": {
+      "": 1.0643
+    },
+    "n4d-highmem-4": {
+      "": 0.133
+    },
+    "n4d-highmem-48": {
+      "": 1.5964
+    },
+    "n4d-highmem-64": {
+      "": 2.1285
+    },
+    "n4d-highmem-8": {
+      "": 0.2661
+    },
+    "n4d-highmem-80": {
+      "": 2.6606
+    },
+    "n4d-highmem-96": {
+      "": 3.1928
+    },
+    "n4d-standard-16": {
+      "": 0.4053
+    },
+    "n4d-standard-2": {
+      "": 0.0507
+    },
+    "n4d-standard-32": {
+      "": 0.8107
+    },
+    "n4d-standard-4": {
+      "": 0.1013
+    },
+    "n4d-standard-48": {
+      "": 1.216
+    },
+    "n4d-standard-64": {
+      "": 1.6214
+    },
+    "n4d-standard-8": {
+      "": 0.2027
+    },
+    "n4d-standard-80": {
+      "": 2.0267
+    },
+    "n4d-standard-96": {
+      "": 2.4321
+    },
+    "t2a-standard-1": {
+      "": 0.0207
+    },
+    "t2a-standard-16": {
+      "": 0.3312
+    },
+    "t2a-standard-2": {
+      "": 0.0414
+    },
+    "t2a-standard-32": {
+      "": 0.6623
+    },
+    "t2a-standard-4": {
+      "": 0.0828
+    },
+    "t2a-standard-48": {
+      "": 0.9935
+    },
+    "t2a-standard-8": {
+      "": 0.1656
+    },
+    "t2d-standard-1": {
+      "": 0.0253
+    },
+    "t2d-standard-16": {
+      "": 0.4056
+    },
+    "t2d-standard-2": {
+      "": 0.0507
+    },
+    "t2d-standard-32": {
+      "": 0.8111
+    },
+    "t2d-standard-4": {
+      "": 0.1014
+    },
+    "t2d-standard-48": {
+      "": 1.2167
+    },
+    "t2d-standard-60": {
+      "": 1.5209
+    },
+    "t2d-standard-8": {
+      "": 0.2028
+    },
+    "z3-highmem-14-standardlssd": {
+      "": 0.8481
+    },
+    "z3-highmem-16-highlssd": {
+      "": 0.9693
+    },
+    "z3-highmem-176-standardlssd": {
+      "": 10.6624
+    },
+    "z3-highmem-192-highlssd-metal": {
+      "": 11.6317
+    },
+    "z3-highmem-22-highlssd": {
+      "": 1.3328
+    },
+    "z3-highmem-22-standardlssd": {
+      "": 1.3328
+    },
+    "z3-highmem-32-highlssd": {
+      "": 1.9386
+    },
+    "z3-highmem-44-highlssd": {
+      "": 2.6656
+    },
+    "z3-highmem-44-standardlssd": {
+      "": 2.6656
+    },
+    "z3-highmem-8-highlssd": {
+      "": 0.4847
+    },
+    "z3-highmem-88-highlssd": {
+      "": 5.3312
+    },
+    "z3-highmem-88-standardlssd": {
+      "": 5.3312
+    },
+    "z4m-highmem-16": {
+      "": 0.4139
+    },
+    "z4m-highmem-192": {
+      "": 5.005
+    },
+    "z4m-highmem-192-metal": {
+      "": 5.0806
+    },
+    "z4m-highmem-32": {
+      "": 0.8279
+    },
+    "z4m-highmem-48": {
+      "": 1.2418
+    }
+  },
+  "unpriced": [
+    "a4x-highgpu-4g",
+    "a4x-maxgpu-4g-metal",
+    "ct3-hightpu-4t",
+    "ct3p-hightpu-4t",
+    "ct5l-hightpu-1t",
+    "ct5l-hightpu-4t",
+    "ct5l-hightpu-8t",
+    "ct5lp-hightpu-1t",
+    "ct5lp-hightpu-4t",
+    "ct5lp-hightpu-8t",
+    "ct5p-hightpu-4t",
+    "ct6e-standard-1t",
+    "ct6e-standard-4t",
+    "ct6e-standard-8t",
+    "e2-medium",
+    "e2-micro",
+    "e2-small",
+    "f1-micro",
+    "g1-small",
+    "tpu7-standard-1t",
+    "tpu7-standard-4t",
+    "tpu7x-standard-1t",
+    "tpu7x-standard-4t",
+    "x4-1440-24t-metal",
+    "x4-1920-32t-metal",
+    "x4-480-6t-metal",
+    "x4-480-8t-metal",
+    "x4-960-12t-metal",
+    "x4-960-16t-metal",
+    "x4-megamem-1440-metal",
+    "x4-megamem-1920-metal",
+    "x4-megamem-960-metal",
+    "x5-1376-24t-metal",
+    "x5-1376-32t-metal",
+    "x5-2064-48t-metal",
+    "x5-688-12t-metal",
+    "x5-688-16t-metal",
+    "z4d-highmem-16-highlssd",
+    "z4d-highmem-16-standardlssd",
+    "z4d-highmem-192-highlssd",
+    "z4d-highmem-192-standardlssd",
+    "z4d-highmem-32-highlssd",
+    "z4d-highmem-32-standardlssd",
+    "z4d-highmem-384-standardlssd",
+    "z4d-highmem-384-standardlssd-metal",
+    "z4d-highmem-48-highlssd",
+    "z4d-highmem-48-standardlssd",
+    "z4d-highmem-64-highlssd",
+    "z4d-highmem-64-standardlssd",
+    "z4d-highmem-8-highlssd",
+    "z4d-highmem-96-highlssd",
+    "z4d-highmem-96-standardlssd"
+  ]
+}
