@@ -1,0 +1,30 @@
+[
+ {
+  "model": "us.anthropic.claude-opus-5-5",
+  "runs": 195,
+  "requests": 65,
+  "verdicts": {
+   "cheapest": 153,
+   "right: nothing fits": 15,
+   "fits, not the cheapest": 27
+  },
+  "request_read": {
+   "exact": 194,
+   "exact, with added constraints": 1
+  },
+  "right_pct": 86.2,
+  "holds_pct": 100.0,
+  "median_price_over_cheapest": 1.0,
+  "worst_price_over_cheapest": 2.94,
+  "same_answer_every_repeat": "65 of 65",
+  "median_seconds": 17.9,
+  "p95_seconds": 32.5,
+  "engine_median_ms": 36.9,
+  "turns_per_run": 5.0,
+  "matches_per_run": 1.0,
+  "input_tokens_per_run": 16653,
+  "output_tokens_per_run": 1319,
+  "cost_usd": 18.14,
+  "cost_per_run_usd": 0.093
+ }
+]
