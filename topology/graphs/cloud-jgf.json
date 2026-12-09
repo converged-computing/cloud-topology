@@ -26852,19 +26852,17 @@
     }
    },
    {
-    "id": "aws/inf1.24xlarge/gpu0",
+    "id": "aws/inf1.24xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 16,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia aws-inferentia",
-     "capability": null,
      "memory_mib": 8192,
      "paths": {
-      "containment": "/cluster0/aws/inf1.24xlarge/gpu0"
+      "containment": "/cluster0/aws/inf1.24xlarge/accelerator0"
      }
     }
    },
@@ -26926,19 +26924,17 @@
     }
    },
    {
-    "id": "aws/inf1.2xlarge/gpu0",
+    "id": "aws/inf1.2xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia aws-inferentia",
-     "capability": null,
      "memory_mib": 8192,
      "paths": {
-      "containment": "/cluster0/aws/inf1.2xlarge/gpu0"
+      "containment": "/cluster0/aws/inf1.2xlarge/accelerator0"
      }
     }
    },
@@ -27000,19 +26996,17 @@
     }
    },
    {
-    "id": "aws/inf1.6xlarge/gpu0",
+    "id": "aws/inf1.6xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia aws-inferentia",
-     "capability": null,
      "memory_mib": 8192,
      "paths": {
-      "containment": "/cluster0/aws/inf1.6xlarge/gpu0"
+      "containment": "/cluster0/aws/inf1.6xlarge/accelerator0"
      }
     }
    },
@@ -27074,19 +27068,17 @@
     }
    },
    {
-    "id": "aws/inf1.xlarge/gpu0",
+    "id": "aws/inf1.xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia aws-inferentia",
-     "capability": null,
      "memory_mib": 8192,
      "paths": {
-      "containment": "/cluster0/aws/inf1.xlarge/gpu0"
+      "containment": "/cluster0/aws/inf1.xlarge/accelerator0"
      }
     }
    },
@@ -27148,19 +27140,17 @@
     }
    },
    {
-    "id": "aws/inf2.24xlarge/gpu0",
+    "id": "aws/inf2.24xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 6,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia2 aws-inferentia2",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/inf2.24xlarge/gpu0"
+      "containment": "/cluster0/aws/inf2.24xlarge/accelerator0"
      }
     }
    },
@@ -27222,19 +27212,17 @@
     }
    },
    {
-    "id": "aws/inf2.48xlarge/gpu0",
+    "id": "aws/inf2.48xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 12,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia2 aws-inferentia2",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/inf2.48xlarge/gpu0"
+      "containment": "/cluster0/aws/inf2.48xlarge/accelerator0"
      }
     }
    },
@@ -27296,19 +27284,17 @@
     }
    },
    {
-    "id": "aws/inf2.8xlarge/gpu0",
+    "id": "aws/inf2.8xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia2 aws-inferentia2",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/inf2.8xlarge/gpu0"
+      "containment": "/cluster0/aws/inf2.8xlarge/accelerator0"
      }
     }
    },
@@ -27370,19 +27356,17 @@
     }
    },
    {
-    "id": "aws/inf2.xlarge/gpu0",
+    "id": "aws/inf2.xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "aws inferentia2 aws-inferentia2",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/inf2.xlarge/gpu0"
+      "containment": "/cluster0/aws/inf2.xlarge/accelerator0"
      }
     }
    },
@@ -69370,19 +69354,17 @@
     }
    },
    {
-    "id": "aws/trn1.2xlarge/gpu0",
+    "id": "aws/trn1.2xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "aws trainium aws-trainium",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/trn1.2xlarge/gpu0"
+      "containment": "/cluster0/aws/trn1.2xlarge/accelerator0"
      }
     }
    },
@@ -69444,19 +69426,17 @@
     }
    },
    {
-    "id": "aws/trn1.32xlarge/gpu0",
+    "id": "aws/trn1.32xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 16,
      "unit": "",
-     "vendor": "other",
      "model": "aws trainium aws-trainium",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/trn1.32xlarge/gpu0"
+      "containment": "/cluster0/aws/trn1.32xlarge/accelerator0"
      }
     }
    },
@@ -69623,19 +69603,17 @@
     }
    },
    {
-    "id": "aws/trn1n.32xlarge/gpu0",
+    "id": "aws/trn1n.32xlarge/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 16,
      "unit": "",
-     "vendor": "other",
      "model": "aws trainium aws-trainium",
-     "capability": null,
      "memory_mib": 32768,
      "paths": {
-      "containment": "/cluster0/aws/trn1n.32xlarge/gpu0"
+      "containment": "/cluster0/aws/trn1n.32xlarge/accelerator0"
      }
     }
    },
@@ -87413,19 +87391,17 @@
     }
    },
    {
-    "id": "gcp/ct3-hightpu-4t/gpu0",
+    "id": "gcp/ct3-hightpu-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct3",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct3-hightpu-4t/gpu0"
+      "containment": "/cluster0/gcp/ct3-hightpu-4t/accelerator0"
      }
     }
    },
@@ -87472,19 +87448,17 @@
     }
    },
    {
-    "id": "gcp/ct3p-hightpu-4t/gpu0",
+    "id": "gcp/ct3p-hightpu-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct3p",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct3p-hightpu-4t/gpu0"
+      "containment": "/cluster0/gcp/ct3p-hightpu-4t/accelerator0"
      }
     }
    },
@@ -87531,19 +87505,17 @@
     }
    },
    {
-    "id": "gcp/ct5l-hightpu-1t/gpu0",
+    "id": "gcp/ct5l-hightpu-1t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "ct5l",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5l-hightpu-1t/gpu0"
+      "containment": "/cluster0/gcp/ct5l-hightpu-1t/accelerator0"
      }
     }
    },
@@ -87590,19 +87562,17 @@
     }
    },
    {
-    "id": "gcp/ct5l-hightpu-4t/gpu0",
+    "id": "gcp/ct5l-hightpu-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct5l",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5l-hightpu-4t/gpu0"
+      "containment": "/cluster0/gcp/ct5l-hightpu-4t/accelerator0"
      }
     }
    },
@@ -87649,19 +87619,17 @@
     }
    },
    {
-    "id": "gcp/ct5l-hightpu-8t/gpu0",
+    "id": "gcp/ct5l-hightpu-8t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 8,
      "unit": "",
-     "vendor": "other",
      "model": "ct5l",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5l-hightpu-8t/gpu0"
+      "containment": "/cluster0/gcp/ct5l-hightpu-8t/accelerator0"
      }
     }
    },
@@ -87708,19 +87676,17 @@
     }
    },
    {
-    "id": "gcp/ct5lp-hightpu-1t/gpu0",
+    "id": "gcp/ct5lp-hightpu-1t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "ct5lp",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5lp-hightpu-1t/gpu0"
+      "containment": "/cluster0/gcp/ct5lp-hightpu-1t/accelerator0"
      }
     }
    },
@@ -87767,19 +87733,17 @@
     }
    },
    {
-    "id": "gcp/ct5lp-hightpu-4t/gpu0",
+    "id": "gcp/ct5lp-hightpu-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct5lp",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5lp-hightpu-4t/gpu0"
+      "containment": "/cluster0/gcp/ct5lp-hightpu-4t/accelerator0"
      }
     }
    },
@@ -87826,19 +87790,17 @@
     }
    },
    {
-    "id": "gcp/ct5lp-hightpu-8t/gpu0",
+    "id": "gcp/ct5lp-hightpu-8t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 8,
      "unit": "",
-     "vendor": "other",
      "model": "ct5lp",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5lp-hightpu-8t/gpu0"
+      "containment": "/cluster0/gcp/ct5lp-hightpu-8t/accelerator0"
      }
     }
    },
@@ -87885,19 +87847,17 @@
     }
    },
    {
-    "id": "gcp/ct5p-hightpu-4t/gpu0",
+    "id": "gcp/ct5p-hightpu-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct5p",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct5p-hightpu-4t/gpu0"
+      "containment": "/cluster0/gcp/ct5p-hightpu-4t/accelerator0"
      }
     }
    },
@@ -87944,19 +87904,17 @@
     }
    },
    {
-    "id": "gcp/ct6e-standard-1t/gpu0",
+    "id": "gcp/ct6e-standard-1t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "ct6e",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct6e-standard-1t/gpu0"
+      "containment": "/cluster0/gcp/ct6e-standard-1t/accelerator0"
      }
     }
    },
@@ -88003,19 +87961,17 @@
     }
    },
    {
-    "id": "gcp/ct6e-standard-4t/gpu0",
+    "id": "gcp/ct6e-standard-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "ct6e",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct6e-standard-4t/gpu0"
+      "containment": "/cluster0/gcp/ct6e-standard-4t/accelerator0"
      }
     }
    },
@@ -88062,19 +88018,17 @@
     }
    },
    {
-    "id": "gcp/ct6e-standard-8t/gpu0",
+    "id": "gcp/ct6e-standard-8t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 8,
      "unit": "",
-     "vendor": "other",
      "model": "ct6e",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/ct6e-standard-8t/gpu0"
+      "containment": "/cluster0/gcp/ct6e-standard-8t/accelerator0"
      }
     }
    },
@@ -98582,19 +98536,17 @@
     }
    },
    {
-    "id": "gcp/tpu7-standard-1t/gpu0",
+    "id": "gcp/tpu7-standard-1t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "tpu7",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/tpu7-standard-1t/gpu0"
+      "containment": "/cluster0/gcp/tpu7-standard-1t/accelerator0"
      }
     }
    },
@@ -98641,19 +98593,17 @@
     }
    },
    {
-    "id": "gcp/tpu7-standard-4t/gpu0",
+    "id": "gcp/tpu7-standard-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "tpu7",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/tpu7-standard-4t/gpu0"
+      "containment": "/cluster0/gcp/tpu7-standard-4t/accelerator0"
      }
     }
    },
@@ -98700,19 +98650,17 @@
     }
    },
    {
-    "id": "gcp/tpu7x-standard-1t/gpu0",
+    "id": "gcp/tpu7x-standard-1t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 1,
      "unit": "",
-     "vendor": "other",
      "model": "tpu7x",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/tpu7x-standard-1t/gpu0"
+      "containment": "/cluster0/gcp/tpu7x-standard-1t/accelerator0"
      }
     }
    },
@@ -98759,19 +98707,17 @@
     }
    },
    {
-    "id": "gcp/tpu7x-standard-4t/gpu0",
+    "id": "gcp/tpu7x-standard-4t/accelerator0",
     "metadata": {
-     "type": "gpu",
-     "basename": "gpu",
-     "name": "gpu0",
+     "type": "accelerator",
+     "basename": "accelerator",
+     "name": "accelerator0",
      "size": 4,
      "unit": "",
-     "vendor": "other",
      "model": "tpu7x",
-     "capability": null,
      "memory_mib": null,
      "paths": {
-      "containment": "/cluster0/gcp/tpu7x-standard-4t/gpu0"
+      "containment": "/cluster0/gcp/tpu7x-standard-4t/accelerator0"
      }
     }
    },
@@ -115687,7 +115633,7 @@
    },
    {
     "source": "aws/inf1.24xlarge",
-    "target": "aws/inf1.24xlarge/gpu0",
+    "target": "aws/inf1.24xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115727,7 +115673,7 @@
    },
    {
     "source": "aws/inf1.2xlarge",
-    "target": "aws/inf1.2xlarge/gpu0",
+    "target": "aws/inf1.2xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115767,7 +115713,7 @@
    },
    {
     "source": "aws/inf1.6xlarge",
-    "target": "aws/inf1.6xlarge/gpu0",
+    "target": "aws/inf1.6xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115807,7 +115753,7 @@
    },
    {
     "source": "aws/inf1.xlarge",
-    "target": "aws/inf1.xlarge/gpu0",
+    "target": "aws/inf1.xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115847,7 +115793,7 @@
    },
    {
     "source": "aws/inf2.24xlarge",
-    "target": "aws/inf2.24xlarge/gpu0",
+    "target": "aws/inf2.24xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115887,7 +115833,7 @@
    },
    {
     "source": "aws/inf2.48xlarge",
-    "target": "aws/inf2.48xlarge/gpu0",
+    "target": "aws/inf2.48xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115927,7 +115873,7 @@
    },
    {
     "source": "aws/inf2.8xlarge",
-    "target": "aws/inf2.8xlarge/gpu0",
+    "target": "aws/inf2.8xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -115967,7 +115913,7 @@
    },
    {
     "source": "aws/inf2.xlarge",
-    "target": "aws/inf2.xlarge/gpu0",
+    "target": "aws/inf2.xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -139487,7 +139433,7 @@
    },
    {
     "source": "aws/trn1.2xlarge",
-    "target": "aws/trn1.2xlarge/gpu0",
+    "target": "aws/trn1.2xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -139527,7 +139473,7 @@
    },
    {
     "source": "aws/trn1.32xlarge",
-    "target": "aws/trn1.32xlarge/gpu0",
+    "target": "aws/trn1.32xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -139623,7 +139569,7 @@
    },
    {
     "source": "aws/trn1n.32xlarge",
-    "target": "aws/trn1n.32xlarge/gpu0",
+    "target": "aws/trn1n.32xlarge/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149695,7 +149641,7 @@
    },
    {
     "source": "gcp/ct3-hightpu-4t",
-    "target": "gcp/ct3-hightpu-4t/gpu0",
+    "target": "gcp/ct3-hightpu-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149727,7 +149673,7 @@
    },
    {
     "source": "gcp/ct3p-hightpu-4t",
-    "target": "gcp/ct3p-hightpu-4t/gpu0",
+    "target": "gcp/ct3p-hightpu-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149759,7 +149705,7 @@
    },
    {
     "source": "gcp/ct5l-hightpu-1t",
-    "target": "gcp/ct5l-hightpu-1t/gpu0",
+    "target": "gcp/ct5l-hightpu-1t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149791,7 +149737,7 @@
    },
    {
     "source": "gcp/ct5l-hightpu-4t",
-    "target": "gcp/ct5l-hightpu-4t/gpu0",
+    "target": "gcp/ct5l-hightpu-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149823,7 +149769,7 @@
    },
    {
     "source": "gcp/ct5l-hightpu-8t",
-    "target": "gcp/ct5l-hightpu-8t/gpu0",
+    "target": "gcp/ct5l-hightpu-8t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149855,7 +149801,7 @@
    },
    {
     "source": "gcp/ct5lp-hightpu-1t",
-    "target": "gcp/ct5lp-hightpu-1t/gpu0",
+    "target": "gcp/ct5lp-hightpu-1t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149887,7 +149833,7 @@
    },
    {
     "source": "gcp/ct5lp-hightpu-4t",
-    "target": "gcp/ct5lp-hightpu-4t/gpu0",
+    "target": "gcp/ct5lp-hightpu-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149919,7 +149865,7 @@
    },
    {
     "source": "gcp/ct5lp-hightpu-8t",
-    "target": "gcp/ct5lp-hightpu-8t/gpu0",
+    "target": "gcp/ct5lp-hightpu-8t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149951,7 +149897,7 @@
    },
    {
     "source": "gcp/ct5p-hightpu-4t",
-    "target": "gcp/ct5p-hightpu-4t/gpu0",
+    "target": "gcp/ct5p-hightpu-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -149983,7 +149929,7 @@
    },
    {
     "source": "gcp/ct6e-standard-1t",
-    "target": "gcp/ct6e-standard-1t/gpu0",
+    "target": "gcp/ct6e-standard-1t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -150015,7 +149961,7 @@
    },
    {
     "source": "gcp/ct6e-standard-4t",
-    "target": "gcp/ct6e-standard-4t/gpu0",
+    "target": "gcp/ct6e-standard-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -150047,7 +149993,7 @@
    },
    {
     "source": "gcp/ct6e-standard-8t",
-    "target": "gcp/ct6e-standard-8t/gpu0",
+    "target": "gcp/ct6e-standard-8t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -156031,7 +155977,7 @@
    },
    {
     "source": "gcp/tpu7-standard-1t",
-    "target": "gcp/tpu7-standard-1t/gpu0",
+    "target": "gcp/tpu7-standard-1t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -156063,7 +156009,7 @@
    },
    {
     "source": "gcp/tpu7-standard-4t",
-    "target": "gcp/tpu7-standard-4t/gpu0",
+    "target": "gcp/tpu7-standard-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -156095,7 +156041,7 @@
    },
    {
     "source": "gcp/tpu7x-standard-1t",
-    "target": "gcp/tpu7x-standard-1t/gpu0",
+    "target": "gcp/tpu7x-standard-1t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"
@@ -156127,7 +156073,7 @@
    },
    {
     "source": "gcp/tpu7x-standard-4t",
-    "target": "gcp/tpu7x-standard-4t/gpu0",
+    "target": "gcp/tpu7x-standard-4t/accelerator0",
     "metadata": {
      "subsystem": "containment",
      "relation": "contains"

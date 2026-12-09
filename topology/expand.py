@@ -80,9 +80,16 @@ def flatten(record, cloud):
         cores = vcpus  # GCP publishes vcpus only
         assumed.append("cores")
 
-    gpus = []
+    # An accelerator that is neither NVIDIA nor AMD is not a GPU: Inferentia
+    # and Trainium chips and TPUs run inference or one framework. They are
+    # kept, as accelerators, so a request for GPUs is not met by them.
+    gpus, accelerators = [], []
     for acc in record.get("accelerators") or []:
         vendor, model, cap = accelerator_facts(acc)
+        if vendor == "other":
+            accelerators.append({"model": model, "count": acc.get("count", 1),
+                                 "memory_mib": acc.get("memory_mib")})
+            continue
         if cap is None:
             assumed.append(f"capability:{model}")
         gpus.append({"vendor": vendor, "model": model, "capability": cap,
@@ -101,7 +108,8 @@ def flatten(record, cloud):
     return {"name": record["name"], "cloud": cloud,
             "family": record.get("family"), "arch": arch, "vcpus": vcpus,
             "cores": cores, "threads_per_core": record.get("threads_per_core"),
-            "memory_mb": record.get("memory_mb"), "gpus": gpus, "nics": nics,
+            "memory_mb": record.get("memory_mb"), "gpus": gpus,
+            "accelerators": accelerators, "nics": nics,
             "efa": any(n["efa"] for n in nics), "assumed": assumed}
 
 
@@ -134,6 +142,9 @@ def add_subtree(row, nodes, edges):
         child(f"gpu{i}", "gpu", g["count"], vendor=g["vendor"],
               model=g["model"], capability=g["capability"],
               memory_mib=g["memory_mib"])
+    for i, a in enumerate(row["accelerators"]):
+        child(f"accelerator{i}", "accelerator", a["count"], model=a["model"],
+              memory_mib=a["memory_mib"])
     for i, n in enumerate(row["nics"]):
         child(f"nic{i}", "nic", 1, gbps=n["gbps"], efa=n["efa"])
 
