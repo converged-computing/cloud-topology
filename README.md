@@ -1,5 +1,7 @@
 # Cloud Topology
 
+[![DOI](https://zenodo.org/badge/github/1441200094.svg)](https://doi.org/10.5281/zenodo.25024996)
+
 Derive graphs for cloud instances our (or more generally, an account) has access to.
 High level, we want the graphs to mirror resources we have quota for. Quota does not guarantee capacity.
 
